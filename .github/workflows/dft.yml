@@ -1,0 +1,29 @@
+name: Scan, ATPG and timing
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: apt-get update && apt-get install -y make curl ca-certificates iverilog yosys=0.52-2 opensta python3
+      - run: make check
+      - run: cat build/timing.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dft-evidence
+          path: |
+            build/*.log
+            build/*.csv
+            build/*.json
+            build/*.sta
+            build/*.map
+            build/*.v
+            build/*.hex
+            build/*.vcd
+            build/*.svg
+            build/*.md

@@ -1,0 +1,9 @@
+read_verilog rtl/accumulator.v
+hierarchy -check -top accumulator
+proc
+opt -nodffe -nosdff
+techmap
+setundef -zero
+opt -nodffe -nosdff
+check -assert
+write_json build/base.json

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 352">
+<rect width="980" height="352" rx="14" fill="#0c2031"/>
+<text x="490" y="28" text-anchor="middle" font-family="monospace" font-size="19" fill="#ecf6ff">SCAN  /  Pattern 1     •     ADD  0xEF + 0x0E → 0xFD</text>
+<rect x="100" y="44" width="376" height="28" fill="#14404b"/>
+<text x="288.0" y="63" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">SHIFT IN</text>
+<rect x="476" y="44" width="94" height="28" fill="#704728"/>
+<text x="523.0" y="63" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">CAPTURE</text>
+<rect x="570" y="44" width="376" height="28" fill="#14404b"/>
+<text x="758.0" y="63" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">SHIFT OUT</text>
+<path d="M100 74 V308" stroke="#335268"/>
+<text x="100" y="329" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">90</text>
+<path d="M194 74 V308" stroke="#335268"/>
+<text x="194" y="329" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">100</text>
+<path d="M288 74 V308" stroke="#335268"/>
+<text x="288" y="329" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">110</text>
+<path d="M382 74 V308" stroke="#335268"/>
+<text x="382" y="329" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">120</text>
+<path d="M476 74 V308" stroke="#335268"/>
+<text x="476" y="329" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">130</text>
+<path d="M570 74 V308" stroke="#335268"/>
+<text x="570" y="329" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">140</text>
+<path d="M664 74 V308" stroke="#335268"/>
+<text x="664" y="329" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">150</text>
+<path d="M758 74 V308" stroke="#335268"/>
+<text x="758" y="329" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">160</text>
+<path d="M852 74 V308" stroke="#335268"/>
+<text x="852" y="329" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">170</text>
+<path d="M946 74 V308" stroke="#335268"/>
+<text x="946" y="329" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">180</text>
+<text x="48" y="329" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">ns</text>
+<text x="48" y="105" text-anchor="middle" font-family="monospace" font-size="15" fill="#67e7d3">clk</text>
+<path d="M100.0 110 H137.6V90 H184.60000000000002V110 H231.6V90 H278.6V110 H325.6V90 H372.6V110 H419.6V90 H466.6V110 H513.6V90 H560.6V110 H607.6V90 H654.6V110 H701.6V90 H748.6V110 H795.6V90 H842.6V110 H889.6V90 H936.6V110 H946" stroke="#5be5c5" stroke-width="2" fill="none"/>
+<text x="48" y="151" text-anchor="middle" font-family="monospace" font-size="15" fill="#67e7d3">se</text>
+<path d="M100.0 136 H476.0V156 H570.0V136 H946" stroke="#5be5c5" stroke-width="2" fill="none"/>
+<text x="48" y="197" text-anchor="middle" font-family="monospace" font-size="15" fill="#67e7d3">si</text>
+<text x="147" y="197" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">11</text>
+<text x="241" y="197" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">11</text>
+<text x="335" y="197" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">11</text>
+<text x="429" y="197" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">01</text>
+<text x="523" y="197" text-anchor="middle" font-family="monospace" font-size="15" fill="#ffc37e">00</text>
+<text x="617" y="197" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">00</text>
+<text x="711" y="197" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">00</text>
+<text x="805" y="197" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">00</text>
+<text x="899" y="197" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">00</text>
+<text x="48" y="243" text-anchor="middle" font-family="monospace" font-size="15" fill="#67e7d3">q</text>
+<text x="147" y="243" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">11</text>
+<text x="241" y="243" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">33</text>
+<text x="335" y="243" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">77</text>
+<text x="429" y="243" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">EF</text>
+<text x="523" y="243" text-anchor="middle" font-family="monospace" font-size="15" fill="#ffc37e">FD</text>
+<text x="617" y="243" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">EA</text>
+<text x="711" y="243" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">C4</text>
+<text x="805" y="243" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">88</text>
+<text x="899" y="243" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">00</text>
+<text x="48" y="289" text-anchor="middle" font-family="monospace" font-size="15" fill="#67e7d3">so</text>
+<text x="147" y="289" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">00</text>
+<text x="241" y="289" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">00</text>
+<text x="335" y="289" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">00</text>
+<text x="429" y="289" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">00</text>
+<text x="523" y="289" text-anchor="middle" font-family="monospace" font-size="15" fill="#ffc37e">11</text>
+<text x="617" y="289" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">11</text>
+<text x="711" y="289" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">11</text>
+<text x="805" y="289" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">10</text>
+<text x="899" y="289" text-anchor="middle" font-family="monospace" font-size="15" fill="#ecf6ff">11</text>
+</svg>
