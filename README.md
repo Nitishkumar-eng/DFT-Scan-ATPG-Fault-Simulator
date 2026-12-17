@@ -1,6 +1,9 @@
-# DFT-enabled digital subsystem with scan chains, ATPG and fault simulation
+# ![DFT-enabled digital subsystem with scan chains, ATPG and fault simulation · 245 / 248 stuck-at faults detected](docs/overview.svg)
 
-[![Scan, ATPG and timing](https://github.com/Nitishkumar-eng/DFT-Scan-ATPG-Fault-Simulator/actions/workflows/dft.yml/badge.svg?branch=main)](https://github.com/Nitishkumar-eng/DFT-Scan-ATPG-Fault-Simulator/actions/workflows/dft.yml) [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Scan, ATPG and timing](https://github.com/Nitishkumar-eng/DFT-Scan-ATPG-Fault-Simulator/actions/workflows/dft.yml/badge.svg?branch=main)](https://github.com/Nitishkumar-eng/DFT-Scan-ATPG-Fault-Simulator/actions/workflows/dft.yml) [![MIT](https://img.shields.io/badge/license-MIT-087f70)](LICENSE)
+
+**[Inspect the three redundant faults and the detecting vectors](reports/faults.csv)**  
+[Scan architecture](#architecture) · [Run locally](#run-locally) · [Engineering portfolio](https://github.com/Nitishkumar-eng)
 
 An eight-bit accumulator demonstrates how scan insertion changes controllability, observability and implementation cost. Ten patterns detect **245 of 248 single stuck-at faults (98.79%)** in the functional logic. All three remaining faults are redundant under the stated model.
 
